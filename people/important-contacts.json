@@ -1,0 +1,15 @@
+{
+  "contacts": [
+    {
+      "name": "[CONTACT_NAME]",
+      "relationship": "[RELATIONSHIP]",
+      "context": "[CONTEXT_NOTES]",
+      "priority": "high | normal",
+      "email": "[EMAIL_IF_KNOWN]",
+      "phone": "[PHONE_IF_KNOWN]",
+      "messaging": "[PREFERRED_PLATFORM]"
+    }
+  ],
+  "vip_email_senders": [],
+  "vip_message_senders": []
+}

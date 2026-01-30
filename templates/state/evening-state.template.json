@@ -1,0 +1,17 @@
+{
+  "lastReviewDate": null,
+  "reviewCompletedAt": null,
+  "selfEvaluation": {
+    "usefulness": null,
+    "proactivity": null,
+    "accuracy": null,
+    "communication": null,
+    "learning": null
+  },
+  "keyLearning": null,
+  "whatWorked": null,
+  "overnightApproved": false,
+  "approvedTasks": [],
+  "tasksCompleted": 0,
+  "tasksPending": 0
+}

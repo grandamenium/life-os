@@ -1,0 +1,10 @@
+{
+  "sessionStarted": null,
+  "mode": "idle",
+  "workCompleted": [],
+  "workInProgress": null,
+  "morningBriefingReady": false,
+  "flaggedForReview": [],
+  "guardrailsChecked": true,
+  "externalActionsAttempted": 0
+}

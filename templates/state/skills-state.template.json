@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "skills": {
+    "[INTEGRATION_NAME]": {
+      "enabled": true,
+      "lastProcessed": null,
+      "stats": {
+        "checksToday": 0,
+        "itemsSeen": 0,
+        "tasksCreated": 0
+      }
+    }
+  },
+  "cooldowns": {
+    "email": 1800,
+    "messaging": 900,
+    "research": null,
+    "browser-automation": 300,
+    "[SKILL_NAME]": "[COOLDOWN_SECONDS]"
+  },
+  "timeouts": {
+    "evening-review": null,
+    "research": 600,
+    "browser-automation": 30
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "onboarding_complete": false,
+  "current_stage": null,
+  "stages_completed": [],
+  "questions_asked": {},
+  "user_profile": {
+    "name": null,
+    "preferred_name": null,
+    "timezone": null,
+    "primary_goal": null
+  },
+  "schedule": {
+    "wake_time": null,
+    "sleep_time": null,
+    "morning_review_time": null,
+    "evening_review_time": null
+  },
+  "integrations": {
+    "email": null,
+    "calendar": null,
+    "messages": null
+  },
+  "platform_specific": {
+    "is_claude_code": null
+  }
+}

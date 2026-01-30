@@ -1,0 +1,112 @@
+# Agentic Workspace .gitignore
+
+# ==========================================
+# API Keys and Secrets - NEVER COMMIT
+# ==========================================
+.env
+.env.*
+*.env
+**/.env
+**/api_key
+**/api_key.txt
+**/api_keys.txt
+**/secret
+**/secrets
+**/secrets.json
+**/secrets.yaml
+**/secrets.yml
+
+# Credential files
+credentials*.json
+client_secret*.json
+*credentials*
+*secret*
+*.pem
+*.key
+*.p12
+*.pfx
+*.asc
+
+# API key config directories
+.config/ai-keys/
+ai-keys/
+
+# OAuth tokens
+*token*.json
+*oauth*.json
+*.tokens
+
+# ==========================================
+# State files - TRACKED (templates, not runtime data)
+# ==========================================
+# .state/ is tracked - contains template state files
+
+# ==========================================
+# OS files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Editor and IDE files
+# ==========================================
+*.swp
+*.swo
+*~
+.idea/
+.vscode/settings.json
+*.sublime-workspace
+*.sublime-project
+.project
+.settings/
+*.code-workspace
+
+# ==========================================
+# Temporary and cache files
+# ==========================================
+*.tmp
+*.temp
+*.cache
+.cache/
+__pycache__/
+*.pyc
+node_modules/
+.npm/
+
+# ==========================================
+# Large files and archives
+# ==========================================
+*.log
+*.zip
+*.tar.gz
+*.tar
+*.rar
+*.7z
+
+# ==========================================
+# Build artifacts
+# ==========================================
+dist/
+build/
+*.egg-info/
+*.egg
+
+# ==========================================
+# Security audit outputs (keep private)
+# ==========================================
+security-audit.log
+audit-results/
+vulnerability-report*
+
+# ==========================================
+# Backup files
+# ==========================================
+*.bak
+*.backup
+*.old

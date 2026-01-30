@@ -1,0 +1,12 @@
+{
+  "lastReviewDate": null,
+  "reviewStartedAt": null,
+  "reviewCompletedAt": null,
+  "itemsApproved": [],
+  "itemsDeclined": [],
+  "supportTasksScheduled": [],
+  "weatherFetched": false,
+  "calendarFetched": false,
+  "emailProcessed": false,
+  "messagesProcessed": false
+}
